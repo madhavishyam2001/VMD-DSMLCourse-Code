@@ -1,0 +1,14 @@
+import requests
+
+url = "https://cricbuzz-cricket.p.rapidapi.com/teams/v1/2/players"
+
+headers = {
+	"x-rapidapi-key": "deb0acd51cmsh416de7bed4f927ep13e65ajsn534d62962b2a",
+	"x-rapidapi-host": "cricbuzz-cricket.p.rapidapi.com",
+	"Content-Type": "application/json"
+}
+
+response = requests.get(url, headers=headers)
+
+print(response.json())
+
